@@ -1,0 +1,81 @@
+#ACTIVITY Creating and editing vector
+
+# 1 Create a numeric vector with a length of five
+ 
+ measurements <- c(12.4, 15.8, 10.2, 18.6, 14.1)
+ 
+ #2 Create a character vector with a length of five
+ 
+ sample_id <- c("S01", "S02", "S03", "S04", "S05")
+
+ #3 Assign the character vector as names to numeric vector.
+ names(measurements) <- sample_id
+
+ #4 check
+ 
+ measurements
+
+ #5 Create a new vector that contains the first, third, and fifth indices of the numeric vector.
+
+ 
+ subset_measurements <- measurements[c(1, 3, 5)]
+
+ #6 check
+ 
+ subset_measurements
+
+ 
+#7 Create a new vector that contains the names of the indices in the vector you created in 4.
+ 
+ subset_names <- names(subset_measurements)
+
+ #8 check
+ subset_names
+ 
+ 
+ 
+
+
+
+
+# Activity Vector Math
+Leaf_area <-c(2.5, 1.6, 2.2, 2.6) 
+ Leaf_mass <- c(22, 15, 20, 24)
+ 
+ 
+ 
+ #1 What is the average leaf area and leaf mass? 
+ 
+ avg_leaf_area <- mean(Leaf_area)
+ avg_leaf_mass <- mean(Leaf_mass)
+ 
+ avg_leaf_area
+ avg_leaf_mass
+ 
+ 
+ #2What is the leaf mass/area for each leaf? Create a new vector called LMA containing these values.
+ LMA <- Leaf_mass / Leaf_area
+ 
+ LMA
+ 
+ 
+ #3 What is the average leaf mass/area?
+
+ avg_LMA <- mean(LMA)
+ 
+ avg_LMA
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
